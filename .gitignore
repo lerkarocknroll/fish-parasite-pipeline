@@ -1,0 +1,19 @@
+# Виртуальное окружение
+venv/
+env/
+.env
+.env.example
+
+# Файлы с данными
+*.csv
+*.xlsx
+*.log
+__pycache__/
+*.pyc
+
+# Папка с графиками
+/plots/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
